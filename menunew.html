@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Delicious Dine</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Roboto', sans-serif; background-color: #fffdf7; color: #333; line-height: 1.6; }
+header { background: #3a1c00; padding: 0.5rem 1rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.logo h1 { font-family: 'Playfair Display', serif; font-size: 2rem; color: rgb(231, 226, 135); }
+.tagline { font-style: italic; color: rgb(231, 226, 135); font-size: 0.9rem; padding-left: 30px; }
+nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+nav a { text-decoration: none; color: rgb(231, 226, 135); font-weight: 500; padding: 0.3rem 0.6rem; transition: color 0.3s; }
+nav a:hover { background-color: rgb(231, 226, 135); border-radius: 6px; color: #3a1c00; }
+.hero {
+      position: relative;
+      text-align: center;
+    }
+
+    .hero img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      filter: brightness(0.7);
+    }
+
+    .welcome {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 1.5rem 2rem;
+      border-radius: 12px;
+    }
+
+    .welcome h2 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .menu {
+      padding: 2rem 1rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .menu h2 {
+      color: #c1440e;
+      margin-bottom: 1rem;
+      font-size: 1.8rem;
+      border-bottom: 2px solid #ffc107;
+      display: inline-block;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .card {
+      background-color: #f1cf9e;
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    .card h3 {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.1rem;
+      color: #d2691e;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #444;
+    }
+
+footer { background: #333; color: whitesmoke; text-align: center; padding: 1.5rem; font-size: 0.9rem; margin-top: 2rem; }
+.socials span { margin: 0 0.5rem; font-size: 1.3rem; cursor: pointer; }
+/* Mobile view */
+@media (max-width: 480px) {
+  header { flex-direction: column; align-items: flex-start; }
+  nav { flex-direction: column; gap: 0.5rem; margin-top: 0.5rem; }
+  .logo h1 { font-size: 1.5rem; }
+}
+/* Tablet view */
+@media (min-width: 481px) and (max-width: 768px) {
+  header { flex-direction: column; align-items: flex-start; }
+  nav { flex-wrap: wrap; gap: 0.8rem; }
+  .logo h1 { font-size: 1.8rem; }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<div class="logo">
+<h1>Delicious Dine</h1>
+<p class="tagline">Taste the Tradition</p>
+</div>
+<nav>
+<a href="homepage.html">Home</a>
+<a href="menunew.html">Menu</a>
+<a href="about.html">About</a>
+<a href="contactnew.html">Contact</a>
+<a href="gallery.html">Gallery</a>
+<a href="reservation.html">Reservation</a>
+<a href="testimonials.html">Testimonials</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</header>
+
+<section class="hero">
+<img alt="Banner" src="1751031010643.jpg" style="margin-top: 10px;"/>
+<div class="welcome">
+<h2>Welcome to Delicious Dine</h2>
+<p>Serving joy on every plate!</p>
+</div>
+</section>
+<section class="menu">
+<h2>🍲 Starters</h2>
+<div class="menu-grid">
+<div class="card"><h3>Paneer Tikka <span>₹150</span></h3><p>Grilled cottage cheese with spices</p></div>
+<div class="card"><h3>Veg Spring Rolls <span>₹120</span></h3><p>Crispy rolls filled with veggies</p></div>
+</div>
+<h2>🍛 Main Course</h2>
+<div class="menu-grid">
+<div class="card"><h3>Paneer Butter Masala <span>₹180</span></h3><p>Creamy tomato gravy with soft paneer cubes</p></div>
+<div class="card"><h3>Veg Biryani <span>₹160</span></h3><p>Spiced rice with mixed vegetables</p></div>
+</div>
+<h2>🍰 Desserts</h2>
+<div class="menu-grid">
+<div class="card"><h3>Gulab Jamun <span>₹80</span></h3><p>Soft balls soaked in sugar syrup</p></div>
+<div class="card"><h3>Butterscotch Ice Cream <span>₹90</span></h3><p>Creamy delight with crunchy bits</p></div>
+</div>
+<h2>🍹 Drinks</h2>
+<div class="menu-grid">
+<div class="card"><h3>Masala Chai <span>₹40</span></h3><p>Indian spiced tea</p></div>
+<div class="card"><h3>Cold Coffee <span>₹70</span></h3><p>Chilled and creamy</p></div>
+</div>
+</section>
+<footer>
+<p>📞 123-456-7890 | ✉️ contact@deliciousdine.com</p>
+<p>🏠 123 Food Street, Flavor Town, India</p>
+<div class="socials">
+<span>🔵</span><span>📷</span><span>🐦</span>
+</div>
+<p>© 2025 Delicious Dine. All rights reserved.</p>
+</footer>
+</body>
+</html>

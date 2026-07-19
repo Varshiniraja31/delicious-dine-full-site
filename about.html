@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About | Delicious Dine</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Roboto', sans-serif; background-color: #fffdf7; color: #333; line-height: 1.6; }
+header { background: #3a1c00; padding: 0.5rem 1rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.logo h1 { font-family: 'Playfair Display', serif; font-size: 2rem; color: rgb(231, 226, 135); }
+.tagline { font-style: italic; color: rgb(231, 226, 135); font-size: 0.9rem; padding-left: 30px; }
+nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+nav a { text-decoration: none; color:rgb(231, 226, 135); font-weight: 500; padding: 0.3rem 0.6rem; transition: color 0.3s; }
+nav a:hover { background-color: rgb(231, 226, 135); border-radius: 6px; color: #3a1c00; }
+.about-section {
+      padding: 2rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .about-section h2 {
+      text-align: center;
+      color: #c1440e;
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+    }
+
+    .about-section p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      color: #444;
+      text-align: justify;
+    }
+
+    .about-section img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin: 2rem 0;
+      display: block;
+    }
+
+footer { background: #333; color: whitesmoke; text-align: center; padding: 1.5rem; font-size: 0.9rem; margin-top: 2rem; }
+.socials span { margin: 0 0.5rem; font-size: 1.3rem; cursor: pointer; }
+/* Mobile view */
+@media (max-width: 480px) {
+  header { flex-direction: column; align-items: flex-start; }
+  nav { flex-direction: column; gap: 0.5rem; margin-top: 0.5rem; }
+  .logo h1 { font-size: 1.5rem; }
+}
+/* Tablet view */
+@media (min-width: 481px) and (max-width: 768px) {
+  header { flex-direction: column; align-items: flex-start; }
+  nav { flex-wrap: wrap; gap: 0.8rem; }
+  .logo h1 { font-size: 1.8rem; }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<div class="logo">
+<h1>Delicious Dine</h1>
+<p class="tagline">Taste the Tradition</p>
+</div>
+<nav>
+<a href="homepage.html">Home</a>
+<a href="menunew.html">Menu</a>
+<a href="about.html">About</a>
+<a href="contactnew.html">Contact</a>
+<a href="gallery.html">Gallery</a>
+<a href="reservation.html">Reservation</a>
+<a href="testimonials.html">Testimonials</a>
+<a href="faq.html">FAQ</a>
+</nav>
+</header>
+
+<section class="about-section">
+<h2>About Us</h2>
+<p>
+      Established in 2020, <strong>Delicious Dine</strong> was born from a passion for authentic flavors and heartfelt hospitality. Our restaurant blends traditional Indian recipes with a modern twist, offering you a dining experience that's both nostalgic and fresh.
+    </p>
+<p>
+      Our chefs carefully craft each dish using locally sourced ingredients, ensuring quality and taste in every bite. Whether you're craving a spicy starter, a wholesome main course, or a sweet dessert, we serve every plate with love and care.
+    </p>
+<img alt="Our Restaurant or Team Photo" src="1751009255830.jpg" style="height: 550px; width: 100%;"/>
+<p>
+      At Delicious Dine, you're not just a customer — you're family. We thank you for making us your preferred destination for delightful meals and memorable moments.
+    </p>
+</section>
+<footer>
+<p>📞 123-456-7890 | ✉️ contact@deliciousdine.com</p>
+<p>🏠 123 Food Street, Flavor Town, India</p>
+<div class="socials">
+<span>🔵</span><span>📷</span><span>🐦</span>
+</div>
+<p>© 2025 Delicious Dine. All rights reserved.</p>
+</footer>
+</body>
+</html>

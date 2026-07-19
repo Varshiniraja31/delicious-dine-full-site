@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimonials | Delicious Dine</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Roboto', sans-serif; background-color: #fffdf7; color: #333; line-height: 1.6; }
+    header { background: #3a1c00; padding: 0.5rem 1rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    .logo h1 { font-family: 'Playfair Display', serif; font-size: 2rem; color:rgb(231, 226, 135); }
+    .tagline { font-style: italic; color: rgb(231, 226, 135); font-size: 0.9rem; padding-left: 30px; }
+    nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+    nav a { text-decoration: none; color:rgb(231, 226, 135) ; font-weight: 500; padding: 0.3rem 0.6rem; transition: color 0.3s; }
+    nav a:hover { background-color: rgb(231, 226, 135); border-radius: 6px; color:#3a1c00 ; }
+
+    .testimonials-container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .testimonial-card {
+      background: #f1cf9e;
+      border-radius: 12px;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .testimonial-card:hover {
+      transform: translateY(-5px);
+    }
+    .testimonial-card img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+      border: 3px solid #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .testimonial-name {
+      font-weight: bold;
+      font-size: 1.1rem;
+      margin-bottom: 0.3rem;
+      color: #3a1c00;
+    }
+    .testimonial-rating {
+      color: #ff9800;
+      margin-bottom: 0.5rem;
+    }
+    .testimonial-text {
+      font-size: 0.95rem;
+      color: #444;
+      line-height: 1.4;
+    }
+    
+    footer { background: #333; color: whitesmoke; text-align: center; padding: 1.5rem; font-size: 0.9rem; margin-top: 2rem; }
+    .socials span { margin: 0 0.5rem; font-size: 1.3rem; cursor: pointer; }
+
+    @media (max-width: 480px) {
+      header { flex-direction: column; align-items: flex-start; }
+      nav { flex-direction: column; gap: 0.5rem; margin-top: 0.5rem; }
+      .logo h1 { font-size: 1.5rem; }
+    }
+    @media (min-width: 481px) and (max-width: 768px) {
+      header { flex-direction: column; align-items: flex-start; }
+      nav { flex-wrap: wrap; gap: 0.8rem; }
+      .logo h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <h1>Delicious Dine</h1>
+    <p class="tagline">Taste the Tradition</p>
+  </div>
+  <nav>
+    <a href="homepage.html">Home</a>
+    <a href="menunew.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contactnew.html">Contact</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="reservation.html">Reservation</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+</header>
+
+<section class="testimonials-container">
+  <h2 style="text-align:center;color:#c1440e;margin-bottom:1rem;">What Our Customers Say</h2>
+  <div class="testimonial-grid">
+    <div class="testimonial-card">
+      <img src="1755271488929.jpg" alt="Customer 1">
+      <div class="testimonial-name">Anjali Sharma</div>
+      <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+      <div class="testimonial-text">The food was absolutely delicious, and the ambiance was perfect for a family dinner. Will definitely visit again!</div>
+    </div>
+    <div class="testimonial-card">
+      <img src="1755271488944.jpg" alt="Customer 2">
+      <div class="testimonial-name">Rohit Mehra</div>
+      <div class="testimonial-rating">⭐⭐⭐⭐</div>
+      <div class="testimonial-text">Great service and a wonderful menu selection. The paneer butter masala was to die for!</div>
+    </div>
+    <div class="testimonial-card">
+      <img src="1755271489092.jpg" alt="Customer 3">
+      <div class="testimonial-name">Priya Nair</div>
+      <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+      <div class="testimonial-text">A beautiful dining experience. The staff were friendly, and the desserts were heavenly!</div>
+    </div>
+    <div class="testimonial-card">
+      <img src="1755271488912.jpg" alt="Customer 4">
+      <div class="testimonial-name">Amit Verma</div>
+      <div class="testimonial-rating">⭐⭐⭐⭐</div>
+      <div class="testimonial-text">Easily the best restaurant in town. Perfect blend of flavors, presentation, and hospitality.</div>
+    </div>
+    <div class="testimonial-card">
+      <img src="1755271488958.jpg" alt="Customer 4">
+      <div class="testimonial-name">Rajesh Patel </div>
+      <div class="testimonial-rating">⭐⭐⭐⭐</div>
+      <div class="testimonial-text">The chef's special dish was outstanding.The Presentation and taste were both impressive.</div>
+    </div>
+    <div class="testimonial-card">
+      <img src="1755328354527.jpeg" alt="Customer 4">
+      <div class="testimonial-name">Nalini Rao</div>
+      <div class="testimonial-rating">⭐⭐⭐</div>
+      <div class="testimonial-text">The ambiance was cozy and intimate,perfect for a date night.The food was creative and flavorful.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>📞 123-456-7890 | ✉️ contact@deliciousdine.com</p>
+  <p>🏠 123 Food Street, Flavor Town, India</p>
+  <div class="socials">
+    <span>🔵</span><span>📷</span><span>🐦</span>
+  </div>
+  <p>&copy; 2025 Delicious Dine. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

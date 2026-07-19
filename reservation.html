@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>Reservation | Delicious Dine</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Roboto', sans-serif; background-color: #fffdf7; color: #333; line-height: 1.6; }
+header { background: #3a1c00; padding: 0.5rem 1rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.logo h1 { font-family: 'Playfair Display', serif; font-size: 2rem; color: rgb(231, 226, 135); }
+.tagline { font-style: italic; color: rgb(231, 226, 135); font-size: 0.9rem; padding-left: 30px; }
+nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+nav a { text-decoration: none; color: rgb(231, 226, 135); font-weight: 500; padding: 0.3rem 0.6rem; transition: color 0.3s; }
+nav a:hover { background-color: rgb(231, 226, 135); border-radius: 6px; color: #3a1c00; }
+footer { background: #333; color: whitesmoke; text-align: center; padding: 1.5rem; font-size: 0.9rem; margin-top: 2rem; }
+.socials span { margin: 0 0.5rem; font-size: 1.3rem; cursor: pointer; }
+/* Mobile view */
+@media (max-width: 480px) {
+  header { flex-direction: column; align-items: flex-start; }
+  nav { flex-direction: column; gap: 0.5rem; margin-top: 0.5rem; }
+  .logo h1 { font-size: 1.5rem; }
+}
+/* Tablet view */
+@media (min-width: 481px) and (max-width: 768px) {
+  header { flex-direction: column; align-items: flex-start; }
+  nav { flex-wrap: wrap; gap: 0.8rem; }
+  .logo h1 { font-size: 1.8rem; }
+}
+</style>
+</head><body>
+<header>
+  <div class="logo">
+    <h1>Delicious Dine</h1>
+    <p class="tagline">Taste the Tradition</p>
+  </div>
+  <nav>
+    <a href="homepage.html">Home</a>
+    <a href="menunew.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contactnew.html">Contact</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="reservation.html">Reservation</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+</header>
+<section><h2 style='text-align:center;color:#c1440e;margin:1rem;'>Reservation</h2><form style='max-width:500px;margin:auto;background:#f1cf9e;padding:1rem;border-radius:12px;'><label>Name:</label><input type='text' style='width:100%;padding:0.5rem;margin-bottom:0.5rem;'><label>Date:</label><input type='date' style='width:100%;padding:0.5rem;margin-bottom:0.5rem;'><label>Time:</label><input type='time' style='width:100%;padding:0.5rem;margin-bottom:0.5rem;'><label>Guests:</label><input type='number' style='width:100%;padding:0.5rem;margin-bottom:0.5rem;'><button style='padding:0.5rem 1rem;background:#c1440e;color:white;border:none;border-radius:6px;'>Book Now</button></form></section>
+<footer>
+  <p>📞 123-456-7890 | ✉️ contact@deliciousdine.com</p>
+  <p>🏠 123 Food Street, Flavor Town, India</p>
+  <div class="socials">
+    <span>🔵</span><span>📷</span><span>🐦</span>
+  </div>
+  <p>&copy; 2025 Delicious Dine. All rights reserved.</p>
+</footer>
+</body></html>
